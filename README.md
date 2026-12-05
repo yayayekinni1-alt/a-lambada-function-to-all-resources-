@@ -1,0 +1,1 @@
+# a-lambada-function-to-all-resources-

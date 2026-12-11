@@ -1,1 +1,3 @@
 # a-lambada-function-to-all-resources-
+
+skopeo inspect --raw docker://docker.io/istio/examples-bookinfo-reviews-v1:1.20.3 | jq '.manifests[].platform'

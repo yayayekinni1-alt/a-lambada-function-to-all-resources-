@@ -8,5 +8,11 @@ find ~ -name "*.png" 2>/dev/null
 <img src="{{ url_for('static', filename='uploads/cart-icon.png') }}"
 
 docker compose down
+
+
+
 docker compose down
+
+
+
 

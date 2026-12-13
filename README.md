@@ -15,6 +15,18 @@ docker compose down
 
 docker compose down
 
+provider "aws" {
+  region = "us-east-1"
+}
+
+provider "aws" {
+  alias  = "west"
+  region = "us-west-2"
+}
+
+resource "aws_instance" "foo" {
+  provider = aws.west
+
 output "instance_id" {
   description = "ID of the EC2 instance"
   value       = aws_instance.web.id

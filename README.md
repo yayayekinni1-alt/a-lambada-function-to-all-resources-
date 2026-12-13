@@ -19,6 +19,7 @@ variable "cidr_block" {
   default = "10.0.0.0/16"
 }
 
+VPC INTERNET GATEWAY SUBNETS SAME WAY PUBLIC INFRONT
 
 docker compose build --no-cache
 

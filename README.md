@@ -15,6 +15,7 @@ docker compose down
 
 docker compose down
 
+LOWER LETTERS
 provider "aws" {
   region = "us-east-1"
 }

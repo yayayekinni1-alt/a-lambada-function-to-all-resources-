@@ -15,6 +15,11 @@ docker compose down
 
 docker compose down
 
+output "instance_id" {
+  description = "ID of the EC2 instance"
+  value       = aws_instance.web.id
+}
+
 variable "cidr_block" {
   default = "10.0.0.0/16"
 }

@@ -19,7 +19,7 @@ variable "cidr_block" {
   default = "10.0.0.0/16"
 }
 
-VPC, INTERNET GATEWAY, SUBNETS SAME WAY PUBLIC and Private INFRONT, Elastic IPs for Natgateway/ Natgateway, Routable,  association routable and subnetid,
+"VPC", "INTERNET GATEWAY", "SUBNETS SAME WAY PUBLIC and Private INFRONT", "Elastic IPs for Natgateway/ Natgateway", "Routable",  "association routable and subnetid", always with quotes unless pass a variable
 
 docker compose build --no-cache
 

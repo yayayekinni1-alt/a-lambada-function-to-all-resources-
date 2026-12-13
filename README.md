@@ -20,9 +20,10 @@ output "instance_id" {
   value       = aws_instance.web.id
 }
 
-variable "cidr_block" {
-  default = "10.0.0.0/16"
-}
+variable "instance_type" {
+  type        = string
+  description = "EC2 instance type for the web server"
+  default     = "t2.micro"
 
 "VPC", "INTERNET GATEWAY", "SUBNETS SAME WAY PUBLIC and Private INFRONT", "Elastic IPs default for Natgateway/ Natgateway", "Routable",  "association routable and subnetid", always with quotes unless pass a variable
 

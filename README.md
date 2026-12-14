@@ -28,6 +28,10 @@ provider "aws" {
 resource "aws_instance" "foo" {
   provider = aws.west
 
+module "ec2_instance" {
+  source = "./modules/ec2_instance"
+}
+
 output "instance_id" {
   description = "ID of the EC2 instance"
   value       = aws_instance.web.id

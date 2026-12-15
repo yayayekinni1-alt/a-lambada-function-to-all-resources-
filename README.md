@@ -37,10 +37,7 @@ output "instance_id" {
   value       = aws_instance.web.id
 }
 
-variable "instance_type" {
-  type        = string
-  description = "EC2 instance type for the web server"
-  default     = "t2.micro"
+ always save
 
 "VPC", "INTERNET GATEWAY", "SUBNETS SAME WAY PUBLIC and Private INFRONT", "Elastic IPs default for Natgateway/ Natgateway", "Routable",  "association routable and subnetid", always with quotes unless pass a variable
 

@@ -15,6 +15,26 @@ docker compose down
 
 docker compose down
 
+terraform {
+  backend "s3" {
+    bucket = "tebucketformyaccountbilikisimbyoo"
+    region = "us-east-1"
+    key = "backend/terraform.tfstate"
+    use_lockfile = true
+   }
+}
+
+resource "aws_dynamodb_table" "terraform_lock" {
+  name             = "terraform_lock"
+  hash_key         = "LockID"
+  billing_mode     = "PAY_PER_REQUEST"
+  
+
+  attribute {
+    name = "LockID"
+    type = "S"
+  }
+
 LOWER LETTERS
 provider "aws" {
   region = "us-east-1"

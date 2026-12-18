@@ -1,5 +1,15 @@
 # a-lambada-function-to-all-resources-
 
+Table
+
+| Method | Needs public IP / internet inbound? |
+| --- | --- |
+| Normal SSH from home laptop | ✅ **YES** |
+| **Session Manager** | ❌ **NO!** |
+| Instance Connect Endpoint | ❌ **NO!** |
+| Bastion host | Only the bastion needs public IP |
+| VPN / Direct Connect | ❌ **NO!** |
+
 skopeo inspect --raw docker://docker.io/istio/examples-bookinfo-reviews-v1:1.20.3 | jq '.manifests[].platform'
 
 find ~ -name "*.png" 2>/dev/null

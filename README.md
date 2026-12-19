@@ -1,4 +1,6 @@
 # a-lambada-function-to-all-resources-
+sudo ps -ef | python
+
 
 Table
 

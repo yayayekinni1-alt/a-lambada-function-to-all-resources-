@@ -71,6 +71,8 @@ output "instance_id" {
 
 "VPC", "INTERNET GATEWAY", "SUBNETS SAME WAY PUBLIC and Private INFRONT", "Elastic IPs default for Natgateway/ Natgateway", "Routable",  "association routable and subnetid", always with quotes unless pass a variable
 
+route_cidr_block      = "0.0.0.0/0"
+
 variable "cidr_block" {
   default = "10.0.0.0/16"
 }
